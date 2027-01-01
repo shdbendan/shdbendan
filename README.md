@@ -1,35 +1,41 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="bendan. Build small. Keep it open." />
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/cover-small.png">
+    <img src="./assets/cover.png" width="100%" alt="bendan · 春のよりみち. A girl with long blue hair smiles beside a coastal railway under cherry blossoms.">
+  </picture>
 </p>
 
-### Hi, I'm bendan — 撒谎的笨蛋
+<p align="center">
+  <strong>Hi, I’m bendan (撒谎的笨蛋).</strong><br>
+  I tinker with streaming gear, self-hosted services, and networks. I share the small tools I build along the way.
+</p>
 
-I tinker with streaming tools, self-hosted software, and the space where hardware meets code.
+<p align="center">
+  <a href="https://github.com/shdbendan">@shdbendan</a> · <a href="https://github.com/shdbendan?tab=repositories">Repos</a> · <a href="mailto:love@cherish.pub">Email</a> · <a href="./README.zh-CN.md" lang="zh-CN" hreflang="zh-CN">中文</a>
+</p>
 
-把遇到的小问题，做成可以复用的小工具。
+## <img src="./assets/camera.svg" width="29" align="absmiddle" alt=""> GPU Encoder Bridge
 
-[Explore my repositories](https://github.com/1728643928?tab=repositories) · [Email](mailto:love@cherish.pub)
+**Could I play on a dedicated GPU and encode the stream on integrated graphics?** I built this plugin so I could pick an AMD GPU by name right in the OBS encoder list.
 
----
+<p align="center">
+  <a href="https://github.com/shdbendan/obs-gpu-encoder"><img src="./assets/bridge.svg" width="100%" alt="Example setup. An RX 9060 XT renders the game and OBS, the Ryzen 7 9700X’s integrated GPU encodes the video, and OBS streams it."></a>
+</p>
 
-## Featured project
+In the original setup, the **RX 9060 XT** renders the game and OBS. The **Ryzen 7 9700X’s integrated GPU** encodes the video, and OBS sends it to the streaming service.
 
-### [GPU Encoder Bridge for OBS](https://github.com/1728643928/obs-gpu-encoder)
+`Windows x64` `OBS 33.x` `AMD AMF`
 
-**Your rendering GPU and encoding GPU don't have to be the same.**
+**[Download](https://github.com/shdbendan/obs-gpu-encoder/releases/latest)** · [Releases](https://github.com/shdbendan/obs-gpu-encoder/releases) · [Source](https://github.com/shdbendan/obs-gpu-encoder) · [Contribute](https://github.com/shdbendan/obs-gpu-encoder/blob/main/CONTRIBUTING.md)
 
-Choose an AMD encoder by its actual GPU name while keeping OBS on your rendering GPU. Use OBS's own streaming controls, with a four-language Windows installer and complete, forkable source.
+## <img src="./assets/diary.svg" width="29" align="absmiddle" alt=""> Early experiments
 
-**Windows x64 · OBS 33.x · AMD AMF · Preview**
+I used ChatGPT 3.5 to try two ways of building a homepage.
 
-[Download & releases](https://github.com/1728643928/obs-gpu-encoder/releases) · [Source](https://github.com/1728643928/obs-gpu-encoder) · [中文说明](https://github.com/1728643928/obs-gpu-encoder/blob/main/docs/README.zh-CN.md) · [Contribute](https://github.com/1728643928/obs-gpu-encoder/blob/main/CONTRIBUTING.md)
+- **[GitHub profile templates](https://github.com/shdbendan/Homepage)** · Two README layouts, including an anime-themed version.
+- **[Personal website](https://github.com/shdbendan/personal-homepage)** · The entire page fits in one HTML file.
 
----
-
-## Things I like exploring
-
-- **Streaming & hardware** — OBS, GPU encoding, and making the pieces work together.
-- **Self-hosting & networking** — practical setups and small experiments.
-- **AI & creative tools** — ideas that are worth trying and useful enough to keep.
-
-<sub>Small projects. Public source. Room for someone else to carry them forward.</sub>
+<p align="center">
+  <img src="./assets/farewell.png" width="102" alt="A blue-haired girl waves from the train window."><br>
+  <sub>またね！See you next time.</sub>
+</p>
