@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/shdbendan">@shdbendan</a> · <a href="https://github.com/shdbendan?tab=repositories">Repos</a> · <a href="mailto:love@cherish.pub">Email</a> · <a href="./README.zh-CN.md" lang="zh-CN" hreflang="zh-CN">中文</a>
+  <a href="https://github.com/shdbendan">@shdbendan</a> · <a href="https://github.com/shdbendan?tab=repositories">Repos</a> · <a href="mailto:love@cherish.pub">Email</a> · <a href="./README.zh-CN.md" lang="zh-CN" hreflang="zh-CN">中文</a> · <a href="./README.ja.md" lang="ja" hreflang="ja">日本語</a>
 </p>
 
 ## <img src="./assets/camera.svg" width="29" align="absmiddle" alt=""> GPU Encoder Bridge
